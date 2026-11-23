@@ -1,0 +1,17 @@
+{
+  "TaskName": "Stroop",
+  "onset": {
+    "Description": "Onset of the word stimulus, in seconds from time zero of the run. The room camera has a StartTime of 0 and the face camera a StartTime of 0.2, so an onset of 1.2 is 1.2 seconds into the room video and 1.0 second into the face video."
+  },
+  "trial_type": {
+    "Description": "Congruency of the word and its ink color",
+    "Levels": {
+      "congruent": "Word and ink color match",
+      "incongruent": "Word and ink color differ"
+    }
+  },
+  "response_time": {
+    "Description": "Time from stimulus onset to the spoken response",
+    "Units": "s"
+  }
+}
