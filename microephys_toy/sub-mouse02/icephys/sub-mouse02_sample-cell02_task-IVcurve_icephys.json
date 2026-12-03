@@ -20,10 +20,8 @@
     "RecordingType": "epoched",
     "RecordingDuration": 300,
     "BodyPart": "BRAIN",
-    "BodyPartDetails": "Visual Cortex",
+    "BodyPartDetails": "Primary Visual Cortex",
     "SampleEnvironment": "ex vivo",
     "SliceThickness": 300,
-    "SliceThicknessUnits": "um",
-    "TissueOrigin": "Primary Visual Cortex",
     "CellType": "pyramidal"
 }
