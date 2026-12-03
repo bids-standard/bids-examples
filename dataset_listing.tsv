@@ -95,6 +95,7 @@ emg_TwoHDsEMG	High-density EMG grid recordings from two body parts demonstrating
 emg_TwoWristbands	EMG recordings using two wristbands with dry electrodes to capture forearm muscle activity	n/a	[@neuromechanist](https://github.com/neuromechanist)	emg	channels, electrodes, coordsystem, emg
 mri_chunk	Example MRI dataset to illustrate BIDS chunk entity. A single subject, two chunks.		[@valosekj](https://github.com/valosekj)	anat	T1w
 microephys_toy	Example microelectrode electrophysiology dataset demonstrating extracellular (ecephys) and intracellular (icephys) recordings in NWB format			ecephys, icephys	channels, coordsystem, ecephys, electrodes, events, icephys, probes, samples, scans
+microephys_ecephys_multielectrode_grasp	Utah array recordings from macaque motor cortex during reach-to-grasp task (BEP032)	[link](https://doi.org/10.12751/g-node.f83565)		ecephys	channels, ecephys, electrodes, events, photo, probes, sessions
 atlas-Destrieux				n/a	n/a
 atlas-Schaefer				n/a	n/a
 eyetracking_binocular				beh	events, physio

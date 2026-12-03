@@ -1,0 +1,63 @@
+{
+  "probe_name": {
+    "Description": "Unique identifier for the probe."
+  },
+  "type": {
+    "Description": "Type of the probe."
+  },
+  "anatomical_location": {
+    "Description": "Anatomical location where the probe was implanted, often referring to a specific brain area.",
+    "Levels": {
+      "M1": "Primary Motor Cortex"
+    }
+  },
+  "manufacturer": {
+    "Description": "Manufacturer of the probe."
+  },
+  "device_serial_number": {
+    "Description": "Serial number of the specific probe device."
+  },
+  "hemisphere": {
+    "Description": "Hemisphere in which the probe was implanted.",
+    "Levels": {
+      "R": "Right hemisphere"
+    }
+  },
+  "placement_picture": {
+    "Description": "URL to a picture illustrating the probe's placement."
+  },
+  "dimension_units": {
+    "Description": "Units for probe dimensions (width, height, depth).",
+    "Levels": {
+      "mm": "Millimeters"
+    }
+  },
+  "wires_material": {
+    "Description": "Material of the probe's wires.",
+    "Levels": {
+      "Pt/Au": "Platinum/Gold alloy"
+    }
+  },
+  "wires_diameter": {
+    "Description": "Diameter of the probe's wires."
+  },
+  "wires_length": {
+    "Description": "Length of the probe's wires."
+  },
+  "wires_units": {
+    "Description": "Units for wire dimensions (diameter, length).",
+    "Levels": {
+      "m": "Meters"
+    }
+  },
+  "owner": {
+    "Description": "Institution or entity that owns the probe.",
+    "Levels": {
+      "RIKEN-BSI, Japan": "RIKEN Brain Science Institute, Japan"
+    }
+  },
+  "array_rotation": {
+    "Description": "Rotation of the array in the counter-clockwise direction in degrees, where 0 degrees is defined by projecting the array onto a sagittal view of the brain with the wire bundle extruding to the anterior direction.",
+    "Units": "deg"
+  }
+}

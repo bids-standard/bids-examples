@@ -1,0 +1,46 @@
+{
+  "name": {
+    "Description": "Identifier for the electrode. Corresponds to the electrode number on the probe."
+  },
+  "probe_name": {
+    "Description": "Identifier for the probe to which the electrode belongs.",
+    "Levels": {
+      "UtahArray-8596-001139": "Utah Array with serial number 8596-001139"
+    }
+  },
+  "material": {
+    "Description": "Material of the electrode contact.",
+    "Levels": {
+      "iridium oxide": "Iridium oxide (recording electrodes)",
+      "Pt/Au": "Platinum/Gold (reference wires)"
+    }
+  },
+  "anatomical_location": {
+    "Description": "Anatomical location of the electrode, often referring to a specific brain area.",
+    "Levels": {
+      "M1": "Primary Motor Cortex"
+    }
+  },
+  "hemisphere": {
+    "Description": "Hemisphere in which the electrode is located.",
+    "Levels": {
+      "R": "Right hemisphere",
+      "L": "Left hemisphere"
+    }
+  },
+  "connector_aligned_id": {
+    "Description": "Identifier for the aligned connector pin associated with this electrode."
+  },
+  "impedance_unit": {
+    "Description": "Unit of impedance measurement.",
+    "Levels": {
+      "kOhm": "Kiloohm"
+    }
+  },
+  "insulation": {
+    "Description": "Type of insulation material used for the electrode.",
+    "Levels": {
+      "Parylene-c": "Parylene-c"
+    }
+  }
+}

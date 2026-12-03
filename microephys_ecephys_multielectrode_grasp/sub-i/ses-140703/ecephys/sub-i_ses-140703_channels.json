@@ -1,0 +1,101 @@
+{
+  "name": {
+    "Description": "Channel identifier. Neural channels: chanN_sM where N=electrode number (1-96), M=stream (1=LFP at 1kHz, 2=HP at 30kHz). Behavioral channels: GF=Grip Force (pr=precision grip, side=side grip, 1/2=sensor number), LF=Load Force, Displ=Displacement."
+  },
+  "channel_id": {
+    "Description": "Identifier for the channel. Corresponds to the channel number in the source data file."
+  },
+  "contact_id": {
+    "Description": "Identifier for the contact. 'n/a' indicates not applicable or not specified."
+  },
+  "file_origin": {
+    "Description": "Path to the source data file from which this channel's data originates."
+  },
+  "connector_id": {
+    "Description": "Identifier for the connector used for this channel."
+  },
+  "connector_pin_id": {
+    "Description": "Identifier for the pin on the connector used for this channel."
+  },
+  "nev_dig_factor": {
+    "Description": "Digital conversion factor for Neuralynx (NEV) data."
+  },
+  "nb_sorted_units": {
+    "Description": "Number of sorted units for this channel. 0 indicates no sorted units."
+  },
+  "nev_hi_freq_order": {
+    "Description": "Order of the high-pass frequency filter for NEV spike data."
+  },
+  "nev_hi_freq_type": {
+    "Description": "Type of the high-pass frequency filter for NEV spike data."
+  },
+  "nev_lo_freq_order": {
+    "Description": "Order of the low-pass frequency filter for NEV spike data."
+  },
+  "nev_lo_freq_type": {
+    "Description": "Type of the low-pass frequency filter for NEV spike data."
+  },
+  "nsx_hi_freq_order": {
+    "Description": "Order of the high-pass frequency filter for NSx continuous data."
+  },
+  "nsx_lo_freq_order": {
+    "Description": "Order of the low-pass frequency filter for NSx continuous data."
+  },
+  "nsx_hi_freq_type": {
+    "Description": "Type of the high-pass frequency filter for NSx continuous data."
+  },
+  "nsx_lo_freq_type": {
+    "Description": "Type of the low-pass frequency filter for NSx continuous data."
+  },
+  "nsx": {
+    "Description": "Neuralynx NSx file version or type. E.g., 2 for NS2, 5 for NS5."
+  },
+  "hi_pass_order": {
+    "Description": "Order of the high-pass filter. 'n/a' indicates no high-pass filter applied or not specified."
+  },
+  "lo_pass_order": {
+    "Description": "Order of the low-pass filter. 'n/a' indicates no low-pass filter applied or not specified."
+  },
+  "filter_type": {
+    "Description": "Type of filter applied. 'n/a' indicates no filter applied or not specified.",
+    "Levels": {
+      "n/a": "No filter applied or not specified.",
+      "Butterworth": "Butterworth filter"
+    }
+  },
+  "electrode_reject_HFC": {
+    "Description": "Boolean indicating if high-frequency common mode rejection was applied to the electrode.",
+    "Levels": {
+      "True": "High-frequency common mode rejection was applied.",
+      "False": "High-frequency common mode rejection was not applied.",
+      "n/a": "Not applicable or not specified."
+    }
+  },
+  "electrode_reject_LFC": {
+    "Description": "Boolean indicating if low-frequency common mode rejection was applied to the electrode.",
+    "Levels": {
+      "True": "Low-frequency common mode rejection was applied.",
+      "False": "Low-frequency common mode rejection was not applied.",
+      "n/a": "Not applicable or not specified."
+    }
+  },
+  "electrode_reject_IFC": {
+    "Description": "Boolean indicating if intermediate-frequency common mode rejection was applied to the electrode.",
+    "Levels": {
+      "True": "Intermediate-frequency common mode rejection was applied.",
+      "False": "Intermediate-frequency common mode rejection was not applied.",
+      "n/a": "Not applicable or not specified."
+    }
+  },
+  "connector_aligned_id": {
+    "Description": "Channel ID in a spatially organized grid. 'n/a' indicates not applicable or not specified."
+  },
+  "coordinates_x": {
+    "Description": "X-coordinate of the channel/electrode position. 'n/a' indicates not applicable or not specified.",
+    "Units": "mm"
+  },
+  "coordinates_y": {
+    "Description": "Y-coordinate of the channel/electrode position. 'n/a' indicates not applicable or not specified. Note: This duplicates information from electrodes.tsv and is retained for source data fidelity.",
+    "Units": "mm"
+  }
+}
