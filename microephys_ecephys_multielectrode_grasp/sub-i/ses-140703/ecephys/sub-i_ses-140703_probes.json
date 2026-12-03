@@ -1,63 +1,63 @@
 {
-  "probe_id": {
-    "description": "Unique identifier for the probe."
+  "probe_name": {
+    "Description": "Unique identifier for the probe."
   },
   "type": {
-    "description": "Type of the probe."
+    "Description": "Type of the probe."
   },
   "location": {
-    "description": "Anatomical location where the probe was implanted, often referring to a specific brain area.",
-    "levels": {
+    "Description": "Anatomical location where the probe was implanted, often referring to a specific brain area.",
+    "Levels": {
       "M1": "Primary Motor Cortex"
     }
   },
   "manufacturer": {
-    "description": "Manufacturer of the probe."
+    "Description": "Manufacturer of the probe."
   },
   "device_serial_number": {
-    "description": "Serial number of the specific probe device."
+    "Description": "Serial number of the specific probe device."
   },
   "hemisphere": {
-    "description": "Hemisphere in which the probe was implanted.",
-    "levels": {
-      "right": "Right hemisphere"
+    "Description": "Hemisphere in which the probe was implanted.",
+    "Levels": {
+      "R": "Right hemisphere"
     }
   },
   "placement_picture": {
-    "description": "URL to a picture illustrating the probe's placement."
+    "Description": "URL to a picture illustrating the probe's placement."
   },
   "dimension_units": {
-    "description": "Units for probe dimensions (width, height, depth).",
-    "levels": {
+    "Description": "Units for probe dimensions (width, height, depth).",
+    "Levels": {
       "mm": "Millimeters"
     }
   },
   "wires_material": {
-    "description": "Material of the probe's wires.",
-    "levels": {
+    "Description": "Material of the probe's wires.",
+    "Levels": {
       "Pt/Au": "Platinum/Gold alloy"
     }
   },
   "wires_diameter": {
-    "description": "Diameter of the probe's wires."
+    "Description": "Diameter of the probe's wires."
   },
   "wires_length": {
-    "description": "Length of the probe's wires."
+    "Description": "Length of the probe's wires."
   },
   "wires_units": {
-    "description": "Units for wire dimensions (diameter, length).",
-    "levels": {
+    "Description": "Units for wire dimensions (diameter, length).",
+    "Levels": {
       "m": "Meters"
     }
   },
   "owner": {
-    "description": "Institution or entity that owns the probe.",
-    "levels": {
+    "Description": "Institution or entity that owns the probe.",
+    "Levels": {
       "RIKEN-BSI, Japan": "RIKEN Brain Science Institute, Japan"
     }
   },
   "array_rotation": {
-    "description": "Rotation of the array in the counter-clockwise direction in degrees, where 0 degrees is defined by projecting the array onto a sagittal view of the brain with the wire bundle extruding to the anterior direction.",
-    "units": "deg"
+    "Description": "Rotation of the array in the counter-clockwise direction in degrees, where 0 degrees is defined by projecting the array onto a sagittal view of the brain with the wire bundle extruding to the anterior direction.",
+    "Units": "deg"
   }
 }
