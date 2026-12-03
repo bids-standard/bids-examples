@@ -5,7 +5,7 @@
   "type": {
     "Description": "Type of the probe."
   },
-  "location": {
+  "anatomical_location": {
     "Description": "Anatomical location where the probe was implanted, often referring to a specific brain area.",
     "Levels": {
       "M1": "Primary Motor Cortex"

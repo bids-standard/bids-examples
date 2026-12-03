@@ -1,4 +1,4 @@
-name	probe_name	x	y	z	impedance	material	location	hemisphere	connector_aligned_id	impedance_unit	insulation
+name	probe_name	x	y	z	impedance	material	anatomical_location	hemisphere	connector_aligned_id	impedance_unit	insulation
 1	UtahArray-1025-0503	3.6	0.0	1.5	52	iridium oxide	M1	R	91	kOhm	Parylene-c
 2	UtahArray-1025-0503	3.6	0.4	1.5	44	iridium oxide	M1	R	92	kOhm	Parylene-c
 3	UtahArray-1025-0503	3.6	1.2	1.5	50	iridium oxide	M1	R	94	kOhm	Parylene-c
