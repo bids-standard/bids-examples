@@ -1,10 +1,10 @@
 name	electrode_name	type	units	sampling_frequency	reference	channel_id	contact_id	file_origin	connector_id	connector_pin_id	nev_dig_factor	nb_sorted_units	nsx	low_cutoff	high_cutoff	hi_pass_order	lo_pass_order	filter_type	electrode_reject_HFC	electrode_reject_LFC	electrode_reject_IFC	connector_aligned_id	coordinates_x	coordinates_y	gain
-ainp9	n/a	BEH	uV	1000		137		../../../sourcedata/l101210-001.ns2	5	9	21516	0	2	n/a	n/a										5000
-ainp10	n/a	BEH	uV	1000		138		../../../sourcedata/l101210-001.ns2	5	10	21516	0	2	n/a	n/a										5000
-ainp11	n/a	BEH	uV	1000		139		../../../sourcedata/l101210-001.ns2	5	11	21516	0	2	n/a	n/a										5000
-ainp12	n/a	BEH	uV	1000		140		../../../sourcedata/l101210-001.ns2	5	12	21516	0	2	n/a	n/a										5000
-ainp13	n/a	BEH	uV	1000		141		../../../sourcedata/l101210-001.ns2	5	13	21516	0	2	n/a	n/a										5000
-ainp15	n/a	BEH	uV	1000		143		../../../sourcedata/l101210-001.ns2	5	15	21516	0	2	n/a	n/a										5000
+ainp9	n/a	BEH	uV	1000	n/a	137	n/a	../../../sourcedata/l101210-001.ns2	5	9	21516	0	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+ainp10	n/a	BEH	uV	1000	n/a	138	n/a	../../../sourcedata/l101210-001.ns2	5	10	21516	0	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+ainp11	n/a	BEH	uV	1000	n/a	139	n/a	../../../sourcedata/l101210-001.ns2	5	11	21516	0	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+ainp12	n/a	BEH	uV	1000	n/a	140	n/a	../../../sourcedata/l101210-001.ns2	5	12	21516	0	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+ainp13	n/a	BEH	uV	1000	n/a	141	n/a	../../../sourcedata/l101210-001.ns2	5	13	21516	0	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+ainp15	n/a	BEH	uV	1000	n/a	143	n/a	../../../sourcedata/l101210-001.ns2	5	15	21516	0	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
 chan1	1	HP	uV	30000	ref1	1	1.0	../../../sourcedata/l101210-001.ns5	1	1	1000	0	5	0.3	7500.0	1.0	3.0	butterworth	False	False	False	91.0	3.6	0.0	5000
 chan2	2	HP	uV	30000	ref1	2	2.0	../../../sourcedata/l101210-001.ns5	1	2	1000	0	5	0.3	7500.0	1.0	3.0	butterworth	False	False	True	92.0	3.6	0.4	5000
 chan3	3	HP	uV	30000	ref1	3	3.0	../../../sourcedata/l101210-001.ns5	1	3	1000	1	5	0.3	7500.0	1.0	3.0	butterworth	False	False	False	94.0	3.6	1.2	5000

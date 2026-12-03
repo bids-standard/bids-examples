@@ -95,12 +95,12 @@ chan93_s1	93	LFP	uV	1000	ref1	98	93.0	1	../../../sourcedata/i140703-001.ns2	3	29
 chan94_s1	94	LFP	uV	1000	ref1	99	94.0	1	../../../sourcedata/i140703-001.ns2	3	30	250	1	2	Butterworth	2	Butterworth	1	4	Butterworth	Butterworth	2	0.3	250.0	1.0	4.0	Butterworth	False	False	False	18.0	0.4	2.8	5000
 chan95_s1	95	LFP	uV	1000	ref1	100	95.0	1	../../../sourcedata/i140703-001.ns2	3	31	250	2	2	Butterworth	2	Butterworth	1	4	Butterworth	Butterworth	2	0.3	250.0	1.0	4.0	Butterworth	False	False	False	20.0	0.4	3.6	5000
 chan96_s1	96	LFP	uV	1000	ref1	101	96.0	1	../../../sourcedata/i140703-001.ns2	3	32	250	1	2	Butterworth	2	Butterworth	1	4	Butterworth	Butterworth	2	0.3	250.0	1.0	4.0	Butterworth	False	False	False	9.0	0.0	3.2	5000
-GFpr1_s1	n/a	BEH	mV	1000		0		1	../../../sourcedata/i140703-001.ns2	5	9	21516	0	0		0		0	0			2	n/a	n/a										5000
-GFside1_s1	n/a	BEH	mV	1000		1		1	../../../sourcedata/i140703-001.ns2	5	10	21516	0	0		0		0	0			2	n/a	n/a										5000
-GFpr2_s1	n/a	BEH	mV	1000		2		1	../../../sourcedata/i140703-001.ns2	5	11	21516	0	0		0		0	0			2	n/a	n/a										5000
-GFside2_s1	n/a	BEH	mV	1000		3		1	../../../sourcedata/i140703-001.ns2	5	12	21516	0	0		0		0	0			2	n/a	n/a										5000
-LF_s1	n/a	BEH	mV	1000		4		1	../../../sourcedata/i140703-001.ns2	5	13	21516	0	0		0		0	0			2	n/a	n/a										5000
-Displ_s1	n/a	BEH	mV	1000		5		1	../../../sourcedata/i140703-001.ns2	5	15	21516	0	0		0		0	0			2	n/a	n/a										5000
+GFpr1_s1	n/a	BEH	mV	1000	n/a	0	n/a	1	../../../sourcedata/i140703-001.ns2	5	9	21516	0	0	n/a	0	n/a	0	0	n/a	n/a	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+GFside1_s1	n/a	BEH	mV	1000	n/a	1	n/a	1	../../../sourcedata/i140703-001.ns2	5	10	21516	0	0	n/a	0	n/a	0	0	n/a	n/a	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+GFpr2_s1	n/a	BEH	mV	1000	n/a	2	n/a	1	../../../sourcedata/i140703-001.ns2	5	11	21516	0	0	n/a	0	n/a	0	0	n/a	n/a	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+GFside2_s1	n/a	BEH	mV	1000	n/a	3	n/a	1	../../../sourcedata/i140703-001.ns2	5	12	21516	0	0	n/a	0	n/a	0	0	n/a	n/a	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+LF_s1	n/a	BEH	mV	1000	n/a	4	n/a	1	../../../sourcedata/i140703-001.ns2	5	13	21516	0	0	n/a	0	n/a	0	0	n/a	n/a	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
+Displ_s1	n/a	BEH	mV	1000	n/a	5	n/a	1	../../../sourcedata/i140703-001.ns2	5	15	21516	0	0	n/a	0	n/a	0	0	n/a	n/a	2	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	5000
 chan1_s2	1	HP	uV	30000	ref1	102	1.0	2	../../../sourcedata/i140703-001.ns6	1	1	250	2	2	Butterworth	2	Butterworth	1	4	Butterworth	Butterworth	6	0.3	7500.0	1.0	3.0	Butterworth	False	False	False	93.0	3.6	0.8	5000
 chan2_s2	2	HP	uV	30000	ref1	103	2.0	2	../../../sourcedata/i140703-001.ns6	1	2	250	1	2	Butterworth	2	Butterworth	1	4	Butterworth	Butterworth	6	0.3	7500.0	1.0	3.0	Butterworth	False	False	False	92.0	3.6	0.4	5000
 chan3_s2	3	HP	uV	30000	ref1	104	3.0	2	../../../sourcedata/i140703-001.ns6	1	3	250	1	2	Butterworth	2	Butterworth	1	4	Butterworth	Butterworth	6	0.3	7500.0	1.0	3.0	Butterworth	False	False	False	94.0	3.6	1.2	5000
