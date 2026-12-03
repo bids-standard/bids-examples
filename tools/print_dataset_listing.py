@@ -50,6 +50,7 @@ tables_order = {
     "iEEG": "ieeg",
     "HED": "",
     "MEG": "meg",
+    "Microephys": "ecephys|icephys",
     "Microscopy": "micr",
     "Motion": "motion",
     "MRI": "func",

@@ -260,6 +260,18 @@ DO NOT EDIT DIRECTLY.
 | [ds000247](https://github.com/bids-standard/bids-examples/tree/master/ds000247) | Five minutes, eyes-open, resting-state MEG data from 5 subjects. This is a sample from The Open MEG Archive (OMEGA). | anat, meg                       | T1w, channels, coordsystem, headshape, meg, scans                                                              | [link](https://openneuro.org/datasets/ds000247/versions/00001) | [@guiomar](https://github.com/guiomar)     |
 | [ds000248](https://github.com/bids-standard/bids-examples/tree/master/ds000248) | MNE sample data: Data with visual and auditory stimuli                                                               | anat, meg                       | FLASH, T1w, channels, coordsystem, events, meg, scans                                                          | [link](https://openneuro.org/datasets/ds000248/versions/00001) | [@agramfort](https://github.com/agramfort) |
 
+### Microephys
+
+<!--
+TABLE BELOW IS GENERATED AUTOMATICALLY.
+DO NOT EDIT DIRECTLY.
+-->
+
+| name                                                                                                                                          | description                                                                                                                                 | datatypes        | suffixes                                                                            | link to full data                              | maintained by   |
+|:----------------------------------------------------------------------------------------------------------------------------------------------|:--------------------------------------------------------------------------------------------------------------------------------------------|:-----------------|:------------------------------------------------------------------------------------|:-----------------------------------------------|:----------------|
+| [microephys_ecephys_multielectrode_grasp](https://github.com/bids-standard/bids-examples/tree/master/microephys_ecephys_multielectrode_grasp) | Utah array recordings from macaque motor cortex during reach-to-grasp task (BEP032)                                                         | ecephys          | channels, ecephys, electrodes, events, photo, probes, sessions                      | [link](https://doi.org/10.12751/g-node.f83565) | n/a             |
+| [microephys_toy](https://github.com/bids-standard/bids-examples/tree/master/microephys_toy)                                                   | Example microelectrode electrophysiology dataset demonstrating extracellular (ecephys) and intracellular (icephys) recordings in NWB format | ecephys, icephys | channels, coordsystem, ecephys, electrodes, events, icephys, probes, samples, scans | n/a                                            | n/a             |
+
 ### Microscopy
 
 <!--
