@@ -91,9 +91,11 @@
     "Description": "Channel ID in a spatially organized grid. 'n/a' indicates not applicable or not specified."
   },
   "coordinates_x": {
-    "Description": "X-coordinate of the channel/electrode position. 'n/a' indicates not applicable or not specified."
+    "Description": "X-coordinate of the channel/electrode position. 'n/a' indicates not applicable or not specified.",
+    "Units": "mm"
   },
   "coordinates_y": {
-    "Description": "Y-coordinate of the channel/electrode position. 'n/a' indicates not applicable or not specified. Note: This duplicates information from electrodes.tsv and is retained for source data fidelity."
+    "Description": "Y-coordinate of the channel/electrode position. 'n/a' indicates not applicable or not specified. Note: This duplicates information from electrodes.tsv and is retained for source data fidelity.",
+    "Units": "mm"
   }
 }
