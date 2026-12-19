@@ -167,6 +167,17 @@ DO NOT EDIT DIRECTLY.
 | [eyetracking_binocular](https://github.com/bids-standard/bids-examples/tree/master/eyetracking_binocular)   | n/a                                                                                         | beh                             | events, physio                                                                                                 | n/a                                              | n/a                                        |
 | [synthetic](https://github.com/bids-standard/bids-examples/tree/master/synthetic)                           | A synthetic dataset                                                                         | anat, beh, func                 | T1w, beh, bold, events, physio, scans, sessions, stim                                                          | n/a                                              | [@effigies](https://github.com/effigies)   |
 
+### CT
+
+<!--
+TABLE BELOW IS GENERATED AUTOMATICALLY.
+DO NOT EDIT DIRECTLY.
+-->
+
+| name                                                                      | description                                                                        | datatypes   | suffixes   | link to full data   | maintained by                                |
+|:--------------------------------------------------------------------------|:-----------------------------------------------------------------------------------|:------------|:-----------|:--------------------|:---------------------------------------------|
+| [ct001](https://github.com/bids-standard/bids-examples/tree/master/ct001) | Synthetic head CT: dose modulation, contrast with two reconstructions, gantry tilt | ct          | ct         | n/a                 | [@H4lBarAd11](https://github.com/H4lBarAd11) |
+
 ### EEG
 
 <!--
