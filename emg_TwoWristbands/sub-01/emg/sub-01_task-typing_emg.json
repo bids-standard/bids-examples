@@ -6,7 +6,7 @@
 	"EMGGround":"n/a",
 	"Manufacturer":"CTRL-Labs at Meta Reality Labs",
 	"ManufacturersModelName":"SEMG Research Device (SEMG-RD)",
-	"RecordingDuration":1.00,
+	"RecordingDuration":0.50,
 	"RecordingType":"continuous",
 	"SamplingFrequency":2000,
 	"HardwareFilters":{"Lowpass": {"Half amplitude cutoff (Hz)": 850}, "Highpass": {"Half amplitude cutoff (Hz)": 20}},
