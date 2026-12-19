@@ -44,6 +44,7 @@ tables_order = {
     "ASL": "perf",
     "Atlas": "",
     "Behavioral": "beh",
+    "CT": "^ct$",
     "EEG": "^eeg$",
     "EMG": "emg",
     "DWI": "dwi",

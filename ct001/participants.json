@@ -1,0 +1,10 @@
+{
+  "case": {
+    "Description": "What the CT of this subject shows",
+    "Levels": {
+      "dose_modulation": "Head CT whose tube current and exposure change from slice to slice",
+      "contrast_two_reconstructions": "Head CT with contrast, one acquisition reconstructed with two kernels",
+      "gantry_tilt": "Head CT with a tilted gantry, as acquired and resampled"
+    }
+  }
+}

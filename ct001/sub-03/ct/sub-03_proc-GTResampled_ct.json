@@ -1,0 +1,30 @@
+{
+  "Modality": "CT",
+  "Manufacturer": "Synthetic",
+  "ManufacturersModelName": "Digital phantom",
+  "BodyPart": "HEAD",
+  "XRayTubeVoltage": 120,
+  "XRayTubeCurrent": 250,
+  "XRayExposure": 250,
+  "XRayExposureTime": 1000,
+  "FilterType": "FLAT",
+  "FocalSpots": 0.8,
+  "ReconstructionDiameter": 224.0,
+  "ConvolutionKernel": "SOFT",
+  "CTDIvol": 45.0,
+  "GantryTilt": 15.0,
+  "AcquisitionVoxelSize": [
+    3.5,
+    3.5,
+    5.0
+  ],
+  "ReconMatrixSize": [
+    64,
+    64
+  ],
+  "CTDIvolUnit": "mGy",
+  "DLP": 675.0,
+  "DLPUnit": "mGy.cm",
+  "ConversionSoftware": "dcm2niix",
+  "ConversionSoftwareVersion": "v1.0.20261029"
+}
