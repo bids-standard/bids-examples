@@ -1,0 +1,8 @@
+{
+  "DKIParamsFile": "bids::sub-NDAREP505XAD/ses-HBNsiteRU/dwi/models/sub-NDAREP505XAD_ses-HBNsiteRU_acq-64dir_model-dki_param-diffusivity_dwimap.nii.gz",
+  "dependent": "dwi",
+  "Model": {
+    "Type": "DKI",
+    "Description": "Diffusion Kurtosis Imaging"
+  }
+}
