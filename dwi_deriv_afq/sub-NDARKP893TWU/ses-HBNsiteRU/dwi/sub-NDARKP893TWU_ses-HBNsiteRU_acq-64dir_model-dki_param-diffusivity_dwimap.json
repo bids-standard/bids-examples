@@ -1,0 +1,14 @@
+{
+  "Parameters": {
+    "FitMethod": "WLS"
+  },
+  "OutlierRejection": false,
+  "ModelURL": "https://github.com/dipy/dipy/blob/master/dipy/reconst/dki.py",
+  "timing": 50.602977991104126,
+  "dependent": "dwi",
+  "Model": {
+    "Type": "DKI",
+    "Description": "Diffusion Kurtosis Imaging"
+  },
+  "DKIParamsFile": "bids::sub-NDARKP893TWU/ses-HBNsiteRU/dwi/sub-NDARKP893TWU_ses-HBNsiteRU_acq-64dir_model-dki_param-diffusivity_dwimap.nii.gz"
+}
