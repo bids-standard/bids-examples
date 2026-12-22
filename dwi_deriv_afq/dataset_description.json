@@ -1,9 +1,18 @@
 {
-  "Name": "HBN",
-  "Subjects": [
-    "NDARKP893TWU",
-    "NDAREP505XAD",
-    "NDARKT540ZW0"
+  "Name": "pyAFQ derivatives of three Healthy Brain Network (HBN) subjects",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "afq",
+      "Version": "2.1",
+      "CodeURL": "https://github.com/tractometry/pyAFQ"
+    }
   ],
-  "BIDSVersion": "1.4.0"
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.1038/s41597-022-01695-7",
+      "URL": "s3://fcp-indi/data/Projects/HBN/BIDS_curated/derivatives/qsiprep/"
+    }
+  ]
 }
