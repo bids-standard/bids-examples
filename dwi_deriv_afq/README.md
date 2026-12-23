@@ -6,7 +6,10 @@ diffusion MRI tractometry pipeline are stored under BIDS Extension Proposal
 [bids-specification#2333](https://github.com/bids-standard/bids-specification/pull/2333)):
 tractograms with the `_tractogram` suffix in TRX format (`.trx`) with JSON
 sidecars. Whole-brain tractograms have no `tract-` entity; the bundles
-recognized by pyAFQ carry a `tract-<label>` entity. The seed and stopping
+recognized by pyAFQ carry a `tract-<label>` entity, and bundles in one
+hemisphere also carry `hemi-L` or `hemi-R` (for example,
+`hemi-L_tract-Arcuate`). All tractograms carry `prop-prob`, since pyAFQ
+tracked them with probabilistic tractography. The seed and stopping
 masks used for tracking are included as `_mask` images.
 
 The diffusion model maps from the same pyAFQ run (DKI and CSD, `_dwimap`
